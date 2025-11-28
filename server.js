@@ -23,7 +23,7 @@ const io = new Server(server, {
   cors: {
     origin: [
       "http://localhost:5173",                  // dev
-      "https://study-sync-sooty-seven.vercel.app/",  // prod
+      "https://study-sync-sooty-seven.vercel.app",  // prod
     ],
     methods: ["GET", "POST"],
     credentials: true,

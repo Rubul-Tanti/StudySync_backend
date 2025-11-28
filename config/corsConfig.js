@@ -2,7 +2,7 @@ const cors = require("cors");
 
 const corsConfig = cors({
   origin: (origin, callback) => {
-    const allowedOrigin = ["http://localhost:5173","https://study-sync-sooty-seven.vercel.app/"];
+    const allowedOrigin = ["http://localhost:5173","https://study-sync-sooty-seven.vercel.app"];
     if (!origin || allowedOrigin.includes(origin)) {
       callback(null,true);  
     } else {
